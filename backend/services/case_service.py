@@ -1,4 +1,5 @@
 """Ask-Family case system: selected members, frozen AI evidence,
+
 per-case thread, quick verdicts, creator-set final decision."""
 
 import uuid
