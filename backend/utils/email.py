@@ -3,7 +3,6 @@ from email.message import EmailMessage
 import aiosmtplib
 from core.config import settings
 
-
 async def send_verification_email(
     recipient_email: str,
     recipient_name: str,
