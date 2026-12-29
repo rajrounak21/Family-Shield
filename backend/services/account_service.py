@@ -2,7 +2,6 @@
 anonymizes shared traces. Irreversible — caller must verify credentials."""
 
 from bson import ObjectId
-
 from core.database import (
     ai_conversations_collection,
     ai_shared_conversations_collection,
