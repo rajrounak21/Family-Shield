@@ -1,5 +1,4 @@
 """Full account wipe: leaves/dissolves family, deletes private data,
-
 anonymizes shared traces. Irreversible — caller must verify credentials."""
 
 from bson import ObjectId
